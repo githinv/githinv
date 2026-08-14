@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Profile - Githin.V</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+
+  <!-- Apply theme BEFORE rendering -->
+  <script>
+    (function() {
+      const storedTheme = localStorage.getItem('theme') || 'dark';
+      if (storedTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+
+  <!-- QRCode lib -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <style>
+    /* Stylish background shapes */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -100px;
+      left: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, #4f46e5, #3b82f6);
+      opacity: 0.2;
+      border-radius: 50%;
+      z-index: -1;
+    }
+    body::after {
+      content: '';
+      position: fixed;
+      bottom: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, #f43f5e, #fbbf24);
+      opacity: 0.2;
+      border-radius: 50%;
+      z-index: -1;
+    }
+    /* Frosted glass effect for cards */
+    .frosted { backdrop-filter: blur(10px); background-color: rgba(255,255,255,0.1); }
+    .dark .frosted { background-color: rgba(0,0,0,0.3); }
+  </style>
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 font-sans text-gray-800 dark:text-gray-200 transition-colors duration-500">
+
+  <!-- Top Bar with Stylish Toggle -->
+  <div class="flex justify-end p-6">
+    <label class="inline-flex items-center cursor-pointer select-none">
+      <input type="checkbox" id="darkModeToggle" class="sr-only" />
+      <div class="w-14 h-7 rounded-full relative transition-colors bg-gray-300 dark:bg-gray-600">
+        <div id="toggleKnob" class="absolute left-1 top-1 w-5 h-5 bg-white rounded-full shadow-md transition-transform"></div>
+      </div>
+    </label>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="text-center py-16">
+    <h1 class="text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600">GITHIN V</h1>
+    <p class="mt-4 text-2xl text-gray-600 dark:text-gray-300">Embedded Systems & Software Architect | 15+ Years Experience</p>
+  </div>
+
+  <!-- Profile Card -->
+  <div class="max-w-4xl mx-auto p-6 frosted rounded-2xl shadow-xl flex flex-col md:flex-row items-center md:items-start">
+  <div class="w-40 h-40 rounded-full p-1 bg-gradient-to-r from-blue-500 to-indigo-600 shadow-md">
+    <div class="w-full h-full rounded-full overflow-hidden bg-white dark:bg-gray-800">
+      <img src="githinv.png" alt="Profile Photo" class="w-full h-full object-cover" />
+    </div>
+  </div>
+
+    <div class="md:ml-8 mt-6 md:mt-0 flex-1">
+      <p class="text-gray-700 dark:text-gray-300 leading-relaxed ">
+        🔴 Experienced Embedded Electronic & Firmware Architect with over 15+ years of expertise in designing, developing, and optimizing embedded 
+        systems and software solutions. Skilled in system architecture, firmware, and technical leadership across multiple domains
+      </p>
+      <div class="mt-6 space-y-2">
+        <p><strong>🔗 LinkedIn :</strong> <a href="https://www.linkedin.com/in/githinv" target="_blank" rel="noopener noreferrer" class="text-indigo-500 hover:underline">www.linkedin.com/in/githinv</a></p>
+        <p><strong>📧 Email :</strong> <a href="mailto:vgithin@gmail.com" class="text-indigo-500 hover:underline">vgithin@gmail.com</a></p>
+        <p><strong>📞 Phone :</strong> +91-9986613510 </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Experience Section -->
+  <div class="max-w-4xl mx-auto p-6 mt-8 frosted rounded-2xl shadow-xl">
+    <h2 class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600 mb-4">Experience</h2>
+    <ul class="space-y-6">
+      <!-- Company 1 -->
+      <li>
+        <h3 class="text-xl font-semibold">Embedded Architect</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          <span class="text-base font-bold text-gray-800 dark:text-gray-200">Tata Elxsi Ltd</span> 
+          | Sep 2017 - Present
+        </p>
+        <p class="mt-2 text-gray-700 dark:text-gray-300">
+          🟠 Designing innovative solutions for new products and driving platform-level enhancements across STB and CPE, 
+          while working with technologies including RDK, Buildroot, Yocto, Linux Kernel, Bootloader, Filesystems, Wi-Fi, Bluetooth, Networking, 
+          and leading a team of engineers. Ensuring high customer satisfaction through data-driven product improvement and 
+          resolving critical field issues. Delivering robust, high-quality solutions across both offshore and onsite development, 
+          with a focus on ramping up teams for long-term success.
+        </p>
+      </li>
+
+      <!-- Company 2 -->
+      <li>
+        <h3 class="text-xl font-semibold">Project Lead - Embedded Electronics</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          <span class="text-base font-bold text-gray-800 dark:text-gray-200">Asaies Automation Pvt Ltd</span> 
+          | Aug 2015 - Sep 2017
+        </p>
+        <p class="mt-2 text-gray-700 dark:text-gray-300">
+          🟡 Designing and developing embedded products for NEWS Printing Industries, Heavy Electrical, and General-purpose applications, 
+          including motor drivers, redistribution systems, waveguides, and Embedded Linux systems. Developing Firmware for 8-bit and 32-bit MCUs 
+          using UART, SPI, USB, and Modbus, and managing testing, validation, and multiple teams. Handling the full product lifecycle from 
+          schematic capture and CAD design to board bring-up and production, delivering reliable, high-quality solutions.
+        </p>
+      </li>
+
+      <!-- Company 3 -->
+      <li>
+        <h3 class="text-xl font-semibold">Sr, Embedded System Design Engineer</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          <span class="text-base font-bold text-gray-800 dark:text-gray-200">Falcon Electro-Tek Pvt Ltd</span> 
+          | Jul 2012 - Aug 2015
+        </p>
+        <p class="mt-2 text-gray-700 dark:text-gray-300">
+          🟢 Embedded software and firmware development on PIC, AVR, and ARMv7 using Keil µVision and IAR, with expertise in RTOS/bare-metal 
+          optimization and hardware abstraction. Skilled in hardware design with OrCAD/Altium, peripheral drivers (UART, SPI, I2C, GPIO, ADC), 
+          and wireless protocols (Zigbee, Bluetooth, Wi-Fi, NFC). Strong in system bring-up, HAL testing, compliance validation, 
+          and cost-effective, high-quality product delivery.
+        </p>
+      </li>
+
+      <!-- Company 4 -->
+      <li>
+        <h3 class="text-xl font-semibold">Research Fellow</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          <span class="text-base font-bold text-gray-800 dark:text-gray-200">National Institute of Oceanography</span> 
+          | Feb 2011 - Mar 2012
+        </p>
+        <p class="mt-2 text-gray-700 dark:text-gray-300">
+          🔵 Designing and implementing Embedded Linux, ARM, and 8051-based environmental data acquisition systems (Autonomous Weather Stations, 
+          Tide Gauges, and Radar Level Sensor), with expertise in hardware/software optimization, field deployment, and maintenance of 
+          autonomous weather stations and sensors
+        </p>
+      </li>
+
+      <!-- Company 5 -->
+      <li>
+        <h3 class="text-xl font-semibold">Project Coordinator</h3>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          <span class="text-base font-bold text-gray-800 dark:text-gray-200">Sunlit Electro Controls Pvt Ltd</span> 
+          | Jun 2009 - Sep 2010
+        </p>
+        <p class="mt-2 text-gray-700 dark:text-gray-300">
+          🟣 Managing production workflows with expertise in troubleshooting power electronic drivers, logic boards, and synchronization of 
+          electronic ballasts, while contributing to automated product design/programming and supporting technicians in system maintenance
+        </p>
+      </li>
+
+    </ul>
+  </div>
+
+<!-- QR Code -->
+<div class="max-w-4xl mx-auto p-6 mt-8 frosted rounded-2xl shadow-xl flex flex-col items-center">
+  <!-- <h2 class="text-2xl font-bold text-indigo-600 mb-4"> Scan Here </h2> -->
+  <!-- Box around QR code -->
+  <div class="p-4 bg-white rounded-xl shadow-md flex items-center justify-center">
+    <div id="qrcode"></div>
+  </div>
+
+  <p class="mt-4 text-gray-600 dark:text-gray-400 text-sm">Scan to save my contact details</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const vCardMinimal = `BEGIN:VCARD
+  VERSION:3.0
+  FN:Githin.V
+  TEL:+91-9986613510
+  EMAIL:vgithin@gmail.com
+  ORG:Tata Elxsi
+  URL:https://www.linkedin.com/in/githinv
+  END:VCARD`;
+
+	  new QRCode(document.getElementById('qrcode'), {
+		text: vCardMinimal,
+		width: 150,
+		height: 150,
+		colorDark: "#000000",                             // QR code “pixels”
+		colorLight: "#ffffff",                            // QR code background
+		correctLevel: QRCode.CorrectLevel.L
+	  });
+
+      // Dark/Light Mode Toggle
+      const toggle = document.getElementById('darkModeToggle');
+      const knob = document.getElementById('toggleKnob');
+
+      const isDark = document.documentElement.classList.contains('dark');
+      toggle.checked = isDark;
+      knob.style.transform = isDark ? 'translateX(28px)' : 'translateX(0)';
+
+      toggle.addEventListener('change', () => {
+        const newTheme = toggle.checked ? 'dark' : 'light';
+        document.documentElement.classList.toggle('dark', newTheme === 'dark');
+        localStorage.setItem('theme', newTheme);
+        knob.style.transform = newTheme === 'dark' ? 'translateX(28px)' : 'translateX(0)';
+      });
+    });
+  </script>
+</body>
+</html>
