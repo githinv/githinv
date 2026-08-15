@@ -12,8 +12,13 @@
 
   <script>
     (function() {
-      const storedTheme = localStorage.getItem('theme') || 'dark';
-      document.documentElement.classList.toggle('dark', storedTheme === 'dark');
+      const storedTheme = localStorage.getItem('theme');
+  
+      if (storedTheme === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
     })();
   </script>
 
@@ -115,8 +120,8 @@
       </p>
 
       <p class="mt-4 text-gray-700 dark:text-gray-300 leading-relaxed">
-        Seeking an <strong>SME or Embedded Systems Architect</strong> role to drive product architecture,
-        technical innovation and system efficiency.
+        <strong>Embedded Systems Architect & SME</strong> specialize in designing end-to-end connected products, optimizing low-level firmware 
+		and hardware performance, and building high-reliability embedded platforms.
       </p>
 
       <div class="mt-6 grid sm:grid-cols-2 gap-2 text-sm">
